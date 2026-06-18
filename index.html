@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>中国語スペリングテスト Unit8-12</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>📚 中国語スペリングテスト</h1>
+<p>Unit 8 ～ Unit 12</p>
+</header>
+
+<div class="container">
+
+<div class="progressBox">
+<h2>全体の進捗</h2>
+<p id="progress">0%</p>
+</div>
+
+<div class="unitMenu">
+
+<button onclick="loadUnit(8)">
+Unit 8
+</button>
+
+<button onclick="loadUnit(9)">
+Unit 9
+</button>
+
+<button onclick="loadUnit(10)">
+Unit 10
+</button>
+
+<button onclick="loadUnit(11)">
+Unit 11
+</button>
+
+<button onclick="loadUnit(12)">
+Unit 12
+</button>
+
+</div>
+
+<hr>
+
+<div id="studyArea">
+
+<h2>学習画面</h2>
+
+<div class="card">
+
+<h1 id="englishWord"></h1>
+
+<h2 id="chineseWord"></h2>
+
+<p id="pinyin"></p>
+
+<p id="japanese"></p>
+
+<button onclick="speakWord()">🔊 发音</button>
+<button onclick="showPinyin()">拼音</button>
+<button onclick="showJapanese()">日语</button>
+<button onclick="nextWord()">➡ 对其次</button>
+
+</div>
+
+<hr>
+
+<div id="quizArea">
+
+<h2>テスト</h2>
+
+<p id="question">
+英語が表示されます
+</p>
+
+<div id="choices">
+
+</div>
+
+<br>
+
+<button onclick="nextQuestion()">
+下一个问题 Xià yīgè wèntí
+</button>
+
+</div>
+
+<hr>
+
+<div class="resultWrapper">
+
+  <div id="wrongArea">
+
+    <h2>错词 cuò cí</h2>
+
+    <ul id="wrongList"></ul>
+
+<button id="clearBtn"
+onclick="clearMistakes()">
+🗑️
+</button>
+
+
+  </div>
+
+  <div class="scoreCard">
+
+    <h2>成绩 Chéng jì</h2>
+
+    <div id="score">0 / 0</div>
+
+  </div>
+
+  </div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
